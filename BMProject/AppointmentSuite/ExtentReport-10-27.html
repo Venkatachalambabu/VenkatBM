@@ -1,0 +1,1787 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Automation Report</title>
+        <link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+        <link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+	    <link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@6fbbd1c32fbc2463d026da5c6ce2e9eef0d29512/spark/css/spark-style.css" rel="stylesheet" />
+        <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<style type="text/css">
+
+</style></head>    <script src="https://cdn.rawgit.com/extent-framework/extent-github-cdn/7cc78ce/spark/js/jsontree.js"></script>
+<body class="spa -report dark">
+    <div class="app header-dark side-nav-folded">
+        <div class="layout">
+<div class="header navbar">
+    <div class="vheader">
+        <div class="nav-logo">
+          <a href="#">
+            <div class="logo logo-dark" style="background-image: url('https://cdn.rawgit.com/extent-framework/extent-github-cdn/d74480e/commons/img/logo.png')"></div>
+            <div class="logo logo-white" style="background-image: url('https://cdn.rawgit.com/extent-framework/extent-github-cdn/d74480e/commons/img/logo.png')"></div>
+          </a>
+        </div>
+        <ul class="nav-left">
+          <li class="search-box">
+            <a class="search-toggle" href="javascript:void(0);">
+              <i class="search-icon fa fa-search"></i>
+              <i class="search-icon-close fa fa-close"></i>
+            </a>
+          </li>
+          <li class="search-input">
+            <input id="search-tests" class="form-control" type="text" placeholder="Type to search...">
+          </li>
+        </ul>
+        <ul class="nav-right">
+          <li class="m-r-10">
+            <a href="#">
+              <span class="badge badge-primary">AppointmentSuite Results</span>
+            </a>
+          </li>
+            <li class="m-r-10">
+                <a href="#">
+                    <span class="badge badge-primary">27/10/2025 04:16:10 pm</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+</div><div class="side-nav">
+  <div class="side-nav-inner">
+    <ul class="side-nav-menu scrollable">
+      <li class="nav-item dropdown" onclick="toggleView('test-view')">
+        <a id="nav-test" class="dropdown-toggle" href="index.html">
+          <span class="icon-holder">
+            <i class="fa fa-align-left"></i>
+          </span>
+          <span class="title">Tests</span>
+        </a>
+      </li>
+            <li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+        <a id="nav-dashboard" class="dropdown-toggle" href="dashboard.html">
+          <span class="icon-holder">
+            <i class="fa fa-bar-chart"></i>
+          </span>
+          <span class="title">Dashboard</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>            <div class="vcontainer">
+                <div class="main-content">
+<div class="test-wrapper row test-view">
+	<div class="test-list">
+		<div class="test-list-tools">
+			<ul class="tools pull-left">
+				<li>
+					<a href="">
+					<span class="font-size-14">Tests</span>
+					</a>
+				</li>
+			</ul>
+			<ul class="tools text-right">
+				<li class="user-profile dropdown dropdown-animated scale-left">
+					<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+					<i class="fa fa-exclamation-circle"></i>
+					</a>
+					<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+						<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success pull-right"></span></a>
+						<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger pull-right"></span></a>
+						
+						
+						
+						<a class="dropdown-item" status="skip" href="#"><span>Skip</span><span class="status warning pull-right"></span></a>
+						<div class="dropdown-divider"></div>
+						<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+					</ul>
+				</li>
+			</ul>
+		</div>
+		<div class="test-list-wrapper scrollable">
+			<ul class="test-list-item">
+				<li class="test-item"  status="pass" test-id="1"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Login the page with valid values</p>
+							<p class="duration text-sm">0h 0m 12s+682ms</p>
+							<span class="datetime">16:16:11 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Login the page with valid values</h5>
+									<span class='badge badge-success'>10.27.2025 16:16:11</span>
+									<span class='badge badge-danger'>10.27.2025 16:16:23</span>
+									<span class='badge badge-default'>0h 0m 12s+682ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:11 pm</td>
+				<td>
+						URL :https://blindmatrix.software/login?returnUrl=%2Fdashboard
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:11 pm</td>
+				<td>
+						Start Time :27-October-2025 4:16 PM
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:11 pm</td>
+				<td>
+						Enter the company name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:11 pm</td>
+				<td>
+						Enter the user name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:11 pm</td>
+				<td>
+						Click the login Button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:11 pm</td>
+				<td>
+						Login successful
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/Login Successful.png' src='D:\Automation test\testing_team_automation_code/screenshots/Login Successful.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:11 pm</td>
+				<td>
+						Click the login Button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:16:19 pm</td>
+				<td>
+						License popup not found
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:19 pm</td>
+				<td>
+						Expected dP opened: AUTESTING2
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:19 pm</td>
+				<td>
+						Login successful
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/Login Successfully AUTESTING2.png' src='D:\Automation test\testing_team_automation_code/screenshots/Login Successfully AUTESTING2.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:16:23 pm</td>
+				<td>
+						Successfully Dashboard_Plusicon clicked
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="2"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">New_Appointment_Page</p>
+							<p class="duration text-sm">0h 1m 12s+84ms</p>
+							<span class="datetime">16:16:24 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">New_Appointment_Page</h5>
+									<span class='badge badge-success'>10.27.2025 16:16:24</span>
+									<span class='badge badge-danger'>10.27.2025 16:17:36</span>
+									<span class='badge badge-default'>0h 1m 12s+84ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:16:24 pm</td>
+				<td>
+						Started New_Appointment_Form
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:16:26 pm</td>
+				<td>
+						Successfully confirmedRadiobtn clicked
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:26 pm</td>
+				<td>
+						Successfully Enter the search for job Contact box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:16:27 pm</td>
+				<td>
+						Enter The Compayname
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:27 pm</td>
+				<td>
+						Compayname Firstcharater change to upper case
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:16:28 pm</td>
+				<td>
+						Enter The FirstName
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:28 pm</td>
+				<td>
+						You Added FN : BlindmatrixTest 2090
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:28 pm</td>
+				<td>
+						Firstname Firstcharater change to upper case
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:28 pm</td>
+				<td>
+						Successfully Enter The LastName
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:28 pm</td>
+				<td>
+						Lastname Firstcharater change to upper case
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:16:28 pm</td>
+				<td>
+						Enter The address1
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:16:28 pm</td>
+				<td>
+						Enter The address2
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:16:28 pm</td>
+				<td>
+						Enter The towncity
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:16:34 pm</td>
+				<td>
+						Enter The zipcode & postcode
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:16:34 pm</td>
+				<td>
+						Enter The Phone Number
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:16:34 pm</td>
+				<td>
+						Enter The Mobile Number
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:16:34 pm</td>
+				<td>
+						Enter The Email_id
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:34 pm</td>
+				<td>
+						Select the Role Appointment page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:16:35 pm</td>
+				<td>
+						Select The dateTime3 Field
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:35 pm</td>
+				<td>
+						Successfully Fill All Details in New_Appointment_Form Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:16:56 pm</td>
+				<td>
+						Enter The JobDescription
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:16:56 pm</td>
+				<td>
+						Successfully Allocat  Appointment_Type
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:17:04 pm</td>
+				<td>
+						Get all the Details :  firstNameCheck = BlindmatrixTest 2090 companyNameCheck = Zohooo 1494 lastnameCheck = BlindmatrixLastName 2090 zip_pincode = 600021 created_by = 1 AppointmentfinalDate = Oct-27-2025 Appointmentfinalstarttime = 04:00 PM Appointmentfinalendtime = 04:30 PM
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:17:06 pm</td>
+				<td>
+						Successfully Click Save Button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:17:10 pm</td>
+				<td>
+						Successfully Created New Appointment
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:17:10 pm</td>
+				<td>
+						Started AllJob Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:17:10 pm</td>
+				<td>
+						Started the AllJob Section
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:17:10 pm</td>
+				<td>
+						successfully clicked All jobs
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:17:12 pm</td>
+				<td>
+						Search  for FirstName = BlindmatrixTest 2090
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:17:15 pm</td>
+				<td>
+						successfully clicked FirstName = BlindmatrixTest 2090
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:17:15 pm</td>
+				<td>
+						Open New window All Job Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:17:23 pm</td>
+				<td>
+						Successfully verified the heading on the AllJobs page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:17:24 pm</td>
+				<td>
+						Click the AppointmentsTab
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:17:34 pm</td>
+				<td>
+						AppointmentsTab Not Presented
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:17:34 pm</td>
+				<td>
+						Click the Appointmentshowmore
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:17:36 pm</td>
+				<td>
+						The provided appointment has been successfully verified on the AllJobs page
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="3"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Calendar_Page</p>
+							<p class="duration text-sm">0h 0m 7s+179ms</p>
+							<span class="datetime">16:17:36 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Calendar_Page</h5>
+									<span class='badge badge-success'>10.27.2025 16:17:36</span>
+									<span class='badge badge-danger'>10.27.2025 16:17:43</span>
+									<span class='badge badge-default'>0h 0m 7s+179ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:17:43 pm</td>
+				<td>
+						appointment CheckBox  Section is selected Calendar Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:17:43 pm</td>
+				<td>
+						staff default Check  Section is selected Calendar Page
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="skip" test-id="4"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar skip-bg">
+						<i class="fa fa-long-arrow-right text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Appointment_Verified_Calendar_Page</p>
+							<p class="duration text-sm">0h 0m 12s+749ms</p>
+							<span class="datetime">16:17:55 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-skip">Appointment_Verified_Calendar_Page</h5>
+									<span class='badge badge-success'>10.27.2025 16:17:55</span>
+									<span class='badge badge-danger'>10.27.2025 16:18:08</span>
+									<span class='badge badge-default'>0h 0m 12s+749ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:17:55 pm</td>
+				<td>
+						appointment CheckBox  Section is  Alredy selected Calendar Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:17:55 pm</td>
+				<td>
+						staff default Check  Section is Alredy selected Calendar Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:17:59 pm</td>
+				<td>
+						Unexpected fullname format: BlindmatrixTest 2088 BlindmatrixLastName 2088
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:18:01 pm</td>
+				<td>
+						Unexpected fullname format: BlindmatrixTest 2088 BlindmatrixLastName 2088
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:01 pm</td>
+				<td>
+						BD2389==>Outlook Events Yes Appintment Type was Matched  Outlook Events
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-long-arrow-right text-skip"></i></td>
+				<td>4:18:01 pm</td>
+				<td>
+						MUFASA No, Staff name is NOT present in the array → Venky
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-long-arrow-right text-skip"></i></td>
+				<td>4:18:01 pm</td>
+				<td>
+						Automation No, Staff name is NOT present in the array → Venky
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:01 pm</td>
+				<td>
+						BD2389 ==>Oct-27-2025 Yes, Start date is  Matched → 10-27-2025
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:01 pm</td>
+				<td>
+						BD2389==>04:00 PM Yes, Start time is  Matched → 04:00 PM
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:02 pm</td>
+				<td>
+						BD2389==>04:30 PM Yes, End time is  Matched → 04:30 PM
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:18:06 pm</td>
+				<td>
+						Unexpected fullname format: BlindmatrixTest 2088 BlindmatrixLastName 2088
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:18:08 pm</td>
+				<td>
+						Unexpected fullname format: BlindmatrixTest 2088 BlindmatrixLastName 2088
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:08 pm</td>
+				<td>
+						BD2389==>Outlook Events Yes Appintment Type was Matched  Outlook Events
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-long-arrow-right text-skip"></i></td>
+				<td>4:18:08 pm</td>
+				<td>
+						MUFASA No, Staff name is NOT present in the array → Venky
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-long-arrow-right text-skip"></i></td>
+				<td>4:18:08 pm</td>
+				<td>
+						Automation No, Staff name is NOT present in the array → Venky
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:08 pm</td>
+				<td>
+						BD2389 ==>Oct-27-2025 Yes, Start date is  Matched → 10-27-2025
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:08 pm</td>
+				<td>
+						BD2389==>04:00 PM Yes, Start time is  Matched → 04:00 PM
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:08 pm</td>
+				<td>
+						BD2389==>04:30 PM Yes, End time is  Matched → 04:30 PM
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="5"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Calendar_Page</p>
+							<p class="duration text-sm">0h 0m 4s+219ms</p>
+							<span class="datetime">16:18:08 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Calendar_Page</h5>
+									<span class='badge badge-success'>10.27.2025 16:18:08</span>
+									<span class='badge badge-danger'>10.27.2025 16:18:12</span>
+									<span class='badge badge-default'>0h 0m 4s+219ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:18:12 pm</td>
+				<td>
+						appointment CheckBox  Section is  Alredy selected Calendar Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:18:12 pm</td>
+				<td>
+						staff default Check  Section is Alredy selected Calendar Page
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="6"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Calender Setting Integration</p>
+							<p class="duration text-sm">0h 0m 0s+0ms</p>
+							<span class="datetime">16:18:16 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Calender Setting Integration</h5>
+									<span class='badge badge-success'>10.27.2025 16:18:16</span>
+									<span class='badge badge-danger'>10.27.2025 16:18:16</span>
+									<span class='badge badge-default'>0h 0m 0s+0ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="7"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Calendar_Appointment_Settings</p>
+							<p class="duration text-sm">0h 0m 35s+885ms</p>
+							<span class="datetime">16:18:26 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Calendar_Appointment_Settings</h5>
+									<span class='badge badge-success'>10.27.2025 16:18:26</span>
+									<span class='badge badge-danger'>10.27.2025 16:19:02</span>
+									<span class='badge badge-default'>0h 0m 35s+885ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:29 pm</td>
+				<td>
+						Calendar Setup Setting Open Successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:30 pm</td>
+				<td>
+						Calendar Setup Setting Close Successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:31 pm</td>
+				<td>
+						Successfully New_appointment_page_open
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:32 pm</td>
+				<td>
+						Successfully Allow_duplicate_appointment Setting Changed to Enable
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:33 pm</td>
+				<td>
+						Appointment page Now Presentenced  Single Select
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:33 pm</td>
+				<td>
+						Successfully Changed Appointment Single Selected or Multi Seleted Appointment Page And Verified Appointment Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:18:37 pm</td>
+				<td>
+						First_day_of_week_Setting Changed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:40 pm</td>
+				<td>
+						Calendar Setup Setting Open Successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:18:42 pm</td>
+				<td>
+						First_day_of_week_Setting  now Selected Option Monday
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:43 pm</td>
+				<td>
+						First_day_of_week_Setting Selcted now Monday
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:18:43 pm</td>
+				<td>
+						First_day_of_week_Setting All Options [Sunday, Monday]
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:43 pm</td>
+				<td>
+						Calendar Setup Setting Close Successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:45 pm</td>
+				<td>
+						Mon Day Start With You setting is given on the settings page, and the same is also applied on the calendar page Mon
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:45 pm</td>
+				<td>
+						Successfully Changed First_day_of_week_Setting and Verified Celendar Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:48 pm</td>
+				<td>
+						Calendar Setup Setting Open Successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:18:49 pm</td>
+				<td>
+						Default Calendar View Setting Page Options [Day, Week, WorkWeek, Month]
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:49 pm</td>
+				<td>
+						Calendar Setup Setting Close Successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:18:49 pm</td>
+				<td>
+						This isDayAppointment View
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:49 pm</td>
+				<td>
+						Successfully Changed default_calendar_view  and Verified Celendar Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:18:49 pm</td>
+				<td>
+						Enter Work_weeksetting
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:52 pm</td>
+				<td>
+						Calendar Setup Setting Open Successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:53 pm</td>
+				<td>
+						Click Work_weeksetting
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:53 pm</td>
+				<td>
+						Work Week Setting  UnSelectedDay :multiselect-select-all
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:53 pm</td>
+				<td>
+						Work Week Setting  UnSelectedDay :multiselect-search
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:53 pm</td>
+				<td>
+						Work Week Setting  UnSelectedDay :123
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:53 pm</td>
+				<td>
+						Work Week Setting  UnSelectedDay :456
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:53 pm</td>
+				<td>
+						Work Week Setting  UnSelectedDay :789
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:53 pm</td>
+				<td>
+						Calendar Setup Setting Close Successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:54 pm</td>
+				<td>
+						Successfully Changed First_day_of_week_Setting and Verified Celendar Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:54 pm</td>
+				<td>
+						Successfully Changed Work_weeksetting and Verified Celendar Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:57 pm</td>
+				<td>
+						Calendar Setup Setting Open Successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:18:57 pm</td>
+				<td>
+						Successfully Added All Time : [15 min, 30 min, 1 hour]
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:57 pm</td>
+				<td>
+						Successfully Selected  Time : 30 min
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:18:58 pm</td>
+				<td>
+						Successfully New_appointment_page_open
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:00 pm</td>
+				<td>
+						Successfully Get Start Time04:00 PM
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:00 pm</td>
+				<td>
+						Successfully Get End Time04:30 PM
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:00 pm</td>
+				<td>
+						Successfully Calculated Time Duration:0 Hrs 30 Minutes
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:00 pm</td>
+				<td>
+						Successfully Changed Default_appointment_duration Seeting Page And Verified Appointment Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:00 pm</td>
+				<td>
+						Successfully New_appointment_page_Close
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:02 pm</td>
+				<td>
+						Calendar Setup Setting Close Successfully
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="8"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">PostCode Condition Added New Appointment Page</p>
+							<p class="duration text-sm">0h 0m 45s+102ms</p>
+							<span class="datetime">16:19:05 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">PostCode Condition Added New Appointment Page</h5>
+									<span class='badge badge-success'>10.27.2025 16:19:05</span>
+									<span class='badge badge-danger'>10.27.2025 16:19:50</span>
+									<span class='badge badge-default'>0h 0m 45s+102ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:14 pm</td>
+				<td>
+						Calendar Setup Setting Open Successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:19:19 pm</td>
+				<td>
+						Enter Thecalendar_slot_setting Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:22 pm</td>
+				<td>
+						Manageruns Automation Content was Present
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:22 pm</td>
+				<td>
+						Manageruns Automation Content was Verified
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:19:22 pm</td>
+				<td>
+						Excepted post code is There
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:19:22 pm</td>
+				<td>
+						Excepted Appointment Type String 1 Surveyor
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:19:22 pm</td>
+				<td>
+						Excepted Appointment Type String 2 Measurer
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:22 pm</td>
+				<td>
+						Successfully Get the Finaly PostCodeSW1A AA5
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:23 pm</td>
+				<td>
+						Successfully New_appointment_page_open
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:19:24 pm</td>
+				<td>
+						Enter The zipcode & postcode
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:30 pm</td>
+				<td>
+						Successfully Expected String is Present Appintment page Automation Test
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:19:30 pm</td>
+				<td>
+						Successfully Selected Appointment Type Calender Setup Setting Based
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:19:35 pm</td>
+				<td>
+						Appointment  Page Slot View is Presented
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:35 pm</td>
+				<td>
+						Enter The FirstName
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:36 pm</td>
+				<td>
+						Successfully Enter The LastName
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:38 pm</td>
+				<td>
+						Enter The Save Button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:19:47 pm</td>
+				<td>
+						appointment CheckBox  Section is  Alredy selected Calendar Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:19:50 pm</td>
+				<td>
+						staff default Check  Section is selected Calendar Page
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="fail" test-id="9"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar fail-bg">
+						<i class="fa fa-times text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Create Private Appointment</p>
+							<p class="duration text-sm">0h 1m 17s+533ms</p>
+							<span class="datetime">16:20:03 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-fail">Create Private Appointment</h5>
+									<span class='badge badge-success'>10.27.2025 16:20:03</span>
+									<span class='badge badge-danger'>10.27.2025 16:21:20</span>
+									<span class='badge badge-default'>0h 1m 17s+533ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:20:03 pm</td>
+				<td>
+						Successfully Dashboard_Plusicon clicked
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:20:05 pm</td>
+				<td>
+						Private button is Enable
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:20:24 pm</td>
+				<td>
+						Enter The JobDescription
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:20:24 pm</td>
+				<td>
+						Successfully Allocat  Appointment_Type
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:20:36 pm</td>
+				<td>
+						Get The Appointment TypeOutlook Events
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:20:38 pm</td>
+				<td>
+						Get The Appointment Type and Staff NameVenky
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:20:38 pm</td>
+				<td>
+						Get all the Details :  firstNameCheck = BlindmatrixTest 2090 companyNameCheck = Zohooo 1494 lastnameCheck = BlindmatrixLastName 2090 zip_pincode = 600021 created_by = 1 AppointmentfinalDate = Oct-27-2025 Appointmentfinalstarttime = 04:00 PM Appointmentfinalendtime = 04:30 PM
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:20:40 pm</td>
+				<td>
+						Successfully Click Save Button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:20:43 pm</td>
+				<td>
+						Came for InformationAlert You can Click OK Button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:20:43 pm</td>
+				<td>
+						Successfully Click OK Button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:20:44 pm</td>
+				<td>
+						Successfully Created New Appointment
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/Successfully Created New Appointment.png' src='D:\Automation test\testing_team_automation_code/screenshots/Successfully Created New Appointment.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:20:44 pm</td>
+				<td>
+						Toast: Success - Appointment added successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:20:44 pm</td>
+				<td>
+						Successfully Created New Appointment
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:20:47 pm</td>
+				<td>
+						Click The Appointment Type Filter
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:20:47 pm</td>
+				<td>
+						Enter The Appointment Type
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:20:49 pm</td>
+				<td>
+						Appointment CheckBox  Section is selected Calendar Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:20:50 pm</td>
+				<td>
+						appointment CheckBox  Section is selected Calendar Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:20:52 pm</td>
+				<td>
+						Click The Staff Filter
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:20:52 pm</td>
+				<td>
+						Enter The Staff Name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:20:52 pm</td>
+				<td>
+						Staff CheckBox  Section is selected Calendar Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:20:52 pm</td>
+				<td>
+						Staff CheckBox  Section is selected Calendar Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-times text-fail"></i></td>
+				<td>4:21:13 pm</td>
+				<td>
+						Private Check box is not selected
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:21:13 pm</td>
+				<td>
+						Click The Private Radio Button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>4:21:17 pm</td>
+				<td>
+						Click The Confirmed Radio Button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>4:21:20 pm</td>
+				<td>
+						End Time :27-October-2025 4:21 PM
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+			</ul>
+		</div>
+	</div>
+	<div class="test-content scrollable">
+		<div class="test-content-tools">
+			<ul>
+				<li>
+					<a class="back-to-test" href="javascript:void(0)">
+					<i class="fa fa-arrow-left"></i>
+					</a>
+				</li>
+			</ul>
+		</div>
+		<div class="test-content-detail">
+			<div class="detail-body"></div>
+		</div>
+	</div>
+</div>                    <!-- dashboard -->
+<div class="container-fluid p-4 dashboard-view">
+	<div class="row">
+		<div class="col-md-6">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Tests</h6>
+				</div>
+				<div class="card-body">
+					<div class="">
+						<canvas id='parent-analysis' width='115' height='90'></canvas>
+					</div>
+				</div>
+				<div class="card-footer">
+					<div><small data-tooltip='77.778%'>
+						<b>7</b> tests passed
+						</small>
+					</div>
+					<div>
+						<small data-tooltip='11.111%'><b>1</b> tests failed, 
+						<b>1</b> skipped, <b data-tooltip='0%'>0</b> others
+						</small>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col-md-6">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Log events</h6>
+				</div>
+				<div class="card-body">
+					<div class="">
+						<canvas id='events-analysis' width='115' height='90'></canvas>
+					</div>
+				</div>
+				<div class="card-footer">
+					<div><small data-tooltip='57.895%'><b>88</b> events passed</small></div>
+					<div>
+						<small data-tooltip='0.658%'><b>1</b> events failed, 
+						<b data-tooltip='41.447%'>63</b> others
+						</small>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="row">
+		<div class="col-md-3">
+			<div class="card">
+				<div class="card-body box-height-150">
+					<div class="media justify-content-between">
+						<div class="card-header">
+							<h6 class="card-title">Tests</h6>
+							<h2 class="font-size-28 font-weight-light mt-3">9</h2>
+							<span class="text-semibold text-success font-size-15">
+							<i class="ti-arrow-up font-size-11"></i> 
+							<span>77.78%</span>
+							</span>
+						</div>
+						<div class="align-self-end">
+							<i class="fa fa-align-left font-size-70 opacity-01"></i>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col-md-3">
+			<div class="card">
+				<div class="card-body box-height-150">
+					<div class="media justify-content-between">
+						<div class="card-header">
+							<h6 class="card-title">Start</h6>
+							<h4 class="font-weight-light mt-4">27/10/2025 04:16:10 pm</h4>
+							<span class="text-semibold text-success font-size-15">
+						</div>
+						<div class="align-self-end">
+							<i class="fa fa-clock-o font-size-70 text-success opacity-01"></i>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col-md-3">
+			<div class="card">
+				<div class="card-body box-height-150">
+					<div class="media justify-content-between">
+						<div class="card-header">
+							<h6 class="card-title">Duration</h6>
+							<h4 class="font-weight-light mt-4">0h 5m 9s+815ms</h4>
+							<span class="text-semibold font-size-15">
+						</div>
+						<div class="align-self-end">
+							<i class="fa fa-clock-o font-size-70 opacity-01"></i>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="row">
+		<div class="col-md-12">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Timeline</h6>
+				</div>
+				<div class="card-body">
+					<div class="">
+						<canvas id="timeline" height="120"></canvas>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="row">
+		<div class="col-md-4">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Environment</h6>
+				</div>
+				<div class="table-overflow">
+					<table class="table table-sm">
+						<thead>
+							<tr class="bg-gray">
+								<th>Name</th>
+								<th>Value</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>Environment</td>
+								<td>QA</td>
+							</tr>
+							<tr>
+								<td>Tester</td>
+								<td>Santhosh</td>
+							</tr>
+							<tr>
+								<td>OS</td>
+								<td>Windows 11</td>
+							</tr>
+							<tr>
+								<td>OS Version</td>
+								<td>10.0</td>
+							</tr>
+							<tr>
+								<td>Java Version</td>
+								<td>21.0.8</td>
+							</tr>
+							<tr>
+								<td>Environment</td>
+								<td>QA</td>
+							</tr>
+							<tr>
+								<td>Tester</td>
+								<td>Santhosh</td>
+							</tr>
+							<tr>
+								<td>OS</td>
+								<td>Windows 11</td>
+							</tr>
+							<tr>
+								<td>OS Version</td>
+								<td>10.0</td>
+							</tr>
+							<tr>
+								<td>Java Version</td>
+								<td>21.0.8</td>
+							</tr>
+							<tr>
+								<td>User</td>
+								<td>Shift2</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<script>
+	var statusGroup = {
+	    parentCount: 9,
+		passParent: 7,
+		failParent: 1,
+		fatalParent: 0,
+		errorParent: 0,
+		warningParent: 0,
+		skipParent: 1,
+		exceptionsParent: 2,
+		childCount: 0,
+		passChild: 0,
+		failChild: 0,
+		fatalChild: 0,
+		errorChild: 0,
+		warningChild: 0,
+		skipChild: 0,
+		infoChild: 0,
+		debugChild: 0,
+		exceptionsChild: 0,
+		grandChildCount: 0,
+		passGrandChild: 0,
+		failGrandChild: 0,
+		fatalGrandChild: 0,
+		errorGrandChild: 0,
+		warningGrandChild: 0,
+		skipGrandChild: 0,
+		infoGrandChild: 0,
+		debugGrandChild: 0,
+		exceptionsGrandChild: 0,
+		eventsCount: 152,
+		passEvents: 88,
+		failEvents: 1,
+		fatalEvents: 0,
+		errorEvents: 0,
+		warningEvents: 0,
+		skipEvents: 4,
+		infoEvents: 59,
+		debugEvents: 0,
+		exceptionsEvents: 0
+	};
+</script>
+<script>
+	var timeline = {
+	        "Login the page with valid values":12.682,"New_Appointment_Page":72.084,"Calendar_Page":7.179,"Appointment_Verified_Calendar_Page":12.749,"Calendar_Page":4.219,"Calender Setting Integration":0,"Calendar_Appointment_Settings":35.885,"PostCode Condition Added New Appointment Page":45.102,"Create Private Appointment":77.533
+	};
+</script>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ac7abbc71b4bb073da00153a5a3fdbcfe0c95e2a/spark/js/spark-script.js"></script>
+<script type="text/javascript">
+
+
+</script></body>
+</html>

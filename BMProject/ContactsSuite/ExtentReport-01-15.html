@@ -1,0 +1,1931 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Automation Report</title>
+        <link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+        <link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+	    <link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@6fbbd1c32fbc2463d026da5c6ce2e9eef0d29512/spark/css/spark-style.css" rel="stylesheet" />
+        <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<style type="text/css">
+
+</style></head>    <script src="https://cdn.rawgit.com/extent-framework/extent-github-cdn/7cc78ce/spark/js/jsontree.js"></script>
+<body class="spa -report dark">
+    <div class="app header-dark side-nav-folded">
+        <div class="layout">
+<div class="header navbar">
+    <div class="vheader">
+        <div class="nav-logo">
+          <a href="#">
+            <div class="logo logo-dark" style="background-image: url('https://cdn.rawgit.com/extent-framework/extent-github-cdn/d74480e/commons/img/logo.png')"></div>
+            <div class="logo logo-white" style="background-image: url('https://cdn.rawgit.com/extent-framework/extent-github-cdn/d74480e/commons/img/logo.png')"></div>
+          </a>
+        </div>
+        <ul class="nav-left">
+          <li class="search-box">
+            <a class="search-toggle" href="javascript:void(0);">
+              <i class="search-icon fa fa-search"></i>
+              <i class="search-icon-close fa fa-close"></i>
+            </a>
+          </li>
+          <li class="search-input">
+            <input id="search-tests" class="form-control" type="text" placeholder="Type to search...">
+          </li>
+        </ul>
+        <ul class="nav-right">
+          <li class="m-r-10">
+            <a href="#">
+              <span class="badge badge-primary">ContactsSuite Results</span>
+            </a>
+          </li>
+            <li class="m-r-10">
+                <a href="#">
+                    <span class="badge badge-primary">15/01/2026 06:05:41 pm</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+</div><div class="side-nav">
+  <div class="side-nav-inner">
+    <ul class="side-nav-menu scrollable">
+      <li class="nav-item dropdown" onclick="toggleView('test-view')">
+        <a id="nav-test" class="dropdown-toggle" href="index.html">
+          <span class="icon-holder">
+            <i class="fa fa-align-left"></i>
+          </span>
+          <span class="title">Tests</span>
+        </a>
+      </li>
+            <li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+        <a id="nav-dashboard" class="dropdown-toggle" href="dashboard.html">
+          <span class="icon-holder">
+            <i class="fa fa-bar-chart"></i>
+          </span>
+          <span class="title">Dashboard</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>            <div class="vcontainer">
+                <div class="main-content">
+<div class="test-wrapper row test-view">
+	<div class="test-list">
+		<div class="test-list-tools">
+			<ul class="tools pull-left">
+				<li>
+					<a href="">
+					<span class="font-size-14">Tests</span>
+					</a>
+				</li>
+			</ul>
+			<ul class="tools text-right">
+				<li class="user-profile dropdown dropdown-animated scale-left">
+					<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+					<i class="fa fa-exclamation-circle"></i>
+					</a>
+					<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+						<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success pull-right"></span></a>
+						
+						
+						
+						
+						
+						<div class="dropdown-divider"></div>
+						<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+					</ul>
+				</li>
+			</ul>
+		</div>
+		<div class="test-list-wrapper scrollable">
+			<ul class="test-list-item">
+				<li class="test-item"  status="pass" test-id="1"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Login the page with valid values</p>
+							<p class="duration text-sm">0h 0m 6s+555ms</p>
+							<span class="datetime">18:05:41 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Login the page with valid values</h5>
+									<span class='badge badge-success'>01.15.2026 18:05:41</span>
+									<span class='badge badge-danger'>01.15.2026 18:05:48</span>
+									<span class='badge badge-default'>0h 0m 6s+555ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:05:41 pm</td>
+				<td>
+						URL :https://blindmatrix.in/testingsource/login
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:05:41 pm</td>
+				<td>
+						Start Time :15-January-2026 6:05 PM
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:05:41 pm</td>
+				<td>
+						Enter the company name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:05:41 pm</td>
+				<td>
+						Enter the user name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:05:42 pm</td>
+				<td>
+						Click the login Button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:05:46 pm</td>
+				<td>
+						License popup not found
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:05:46 pm</td>
+				<td>
+						Expected dP opened: AQBLINDS
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:05:46 pm</td>
+				<td>
+						Login successful
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/Login Successfully AQBLINDS.png' src='D:\Automation test\testing_team_automation_code/screenshots/Login Successfully AQBLINDS.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:05:48 pm</td>
+				<td>
+						Login successful
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/Login Successful.png' src='D:\Automation test\testing_team_automation_code/screenshots/Login Successful.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:05:48 pm</td>
+				<td>
+						Click the login Button
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="2"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Add_new_account</p>
+							<p class="duration text-sm">0h 0m 16s+182ms</p>
+							<span class="datetime">18:05:58 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Add_new_account</h5>
+									<span class='badge badge-success'>01.15.2026 18:05:58</span>
+									<span class='badge badge-danger'>01.15.2026 18:06:14</span>
+									<span class='badge badge-default'>0h 0m 16s+182ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:05:58 pm</td>
+				<td>
+						Clicked on more option
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:05:58 pm</td>
+				<td>
+						Clicked on contact option
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:00 pm</td>
+				<td>
+						Clicked on add button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:00 pm</td>
+				<td>
+						Clicked on account button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:03 pm</td>
+				<td>
+						Selected account type and clicked on next button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:07 pm</td>
+				<td>
+						Entered company name: Laraveltest D434
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:07 pm</td>
+				<td>
+						Entered phone number: 8745612302
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:08 pm</td>
+				<td>
+						Entered email: blindmatrix2gamil.com
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:10 pm</td>
+				<td>
+						Entered zipcode: MK3
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:11 pm</td>
+				<td>
+						Clicked on zipcode search button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:13 pm</td>
+				<td>
+						Clicked on account save button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:06:14 pm</td>
+				<td>
+						New Account added successfully
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/New Account added successfully.png' src='D:\Automation test\testing_team_automation_code/screenshots/New Account added successfully.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:06:14 pm</td>
+				<td>
+						Toast: Success - Added Successfully
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="3"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Click view account button and verify the company name and account ref</p>
+							<p class="duration text-sm">0h 0m 15s+938ms</p>
+							<span class="datetime">18:06:16 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Click view account button and verify the company name and account ref</h5>
+									<span class='badge badge-success'>01.15.2026 18:06:16</span>
+									<span class='badge badge-danger'>01.15.2026 18:06:32</span>
+									<span class='badge badge-default'>0h 0m 15s+938ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:18 pm</td>
+				<td>
+						Clicked on three dot
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:19 pm</td>
+				<td>
+						Clicked on view account button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:06:19 pm</td>
+				<td>
+						Company name matched: Laraveltest D434
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:06:19 pm</td>
+				<td>
+						Account ref matched: ACCOUNT JL968
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:06:19 pm</td>
+				<td>
+						Added account page
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/account view page.png' src='D:\Automation test\testing_team_automation_code/screenshots/account view page.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:20 pm</td>
+				<td>
+						Clicked on pricing tag
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:22 pm</td>
+				<td>
+						Clicked on vat rate checkbox
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:26 pm</td>
+				<td>
+						Entered vat rate
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:26 pm</td>
+				<td>
+						Entered delivery cost
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:32 pm</td>
+				<td>
+						Clicked on view account cancel button
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="4"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Add new customer information</p>
+							<p class="duration text-sm">0h 0m 33s+688ms</p>
+							<span class="datetime">18:06:32 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Add new customer information</h5>
+									<span class='badge badge-success'>01.15.2026 18:06:32</span>
+									<span class='badge badge-danger'>01.15.2026 18:07:06</span>
+									<span class='badge badge-default'>0h 0m 33s+688ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:06:34 pm</td>
+				<td>
+						Click the next button to Open the Trade contact type customer Add Page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:06:36 pm</td>
+				<td>
+						Add Customer page is displayed successfully: Add New Contact
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:06:43 pm</td>
+				<td>
+						Select salutation
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:43 pm</td>
+				<td>
+						Enter the first name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:06:43 pm</td>
+				<td>
+						Firstname Firstcharater change to upper case
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:43 pm</td>
+				<td>
+						Enter the last name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:06:43 pm</td>
+				<td>
+						lastname Firstcharater change to upper case
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:46 pm</td>
+				<td>
+						lastname Firstcharater not change to upper case
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:06:46 pm</td>
+				<td>
+						Enter invalid mail id error shown:*Enter valid E-mail
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:46 pm</td>
+				<td>
+						Clear the invalid mail
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:47 pm</td>
+				<td>
+						Enter valid Mail id
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:47 pm</td>
+				<td>
+						Enter invalid text not a number enter to check error message showing or not
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:06:47 pm</td>
+				<td>
+						ErroR showns: *Only number is allowed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:47 pm</td>
+				<td>
+						Clear the invalid text in phone text box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:47 pm</td>
+				<td>
+						Enter valid phone number
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:47 pm</td>
+				<td>
+						Enter invalid text not a number enter to check error message showing or not
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:06:47 pm</td>
+				<td>
+						if enter alphapate in mobile field ErroR showns: *Only number is allowed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:47 pm</td>
+				<td>
+						Clear the invalid text in mobile text box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:47 pm</td>
+				<td>
+						Enter the mobile nuber after clear invalid mobile number
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:50 pm</td>
+				<td>
+						click the defcontact
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:06:50 pm</td>
+				<td>
+						Default contact selected succesfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:58 pm</td>
+				<td>
+						Enter the company name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:59 pm</td>
+				<td>
+						Select Address Type
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:59 pm</td>
+				<td>
+						Enter the Address1 in text box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:59 pm</td>
+				<td>
+						Enter the Address2 in text box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:06:59 pm</td>
+				<td>
+						Enter the city in text box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:02 pm</td>
+				<td>
+						Click zipcode search field
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:02 pm</td>
+				<td>
+						Click the state field
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:02 pm</td>
+				<td>
+						Enter the desierd state
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:02 pm</td>
+				<td>
+						currency shown; GBP(£)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:03 pm</td>
+				<td>
+						Entered multiline text in Multiple Line field
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:04 pm</td>
+				<td>
+						Selected radio button in Radio Button field
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:05 pm</td>
+				<td>
+						Click the save button to save the customer information
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:06 pm</td>
+				<td>
+						New Customer Added successfully
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/New Customer Added.png' src='D:\Automation test\testing_team_automation_code/screenshots/New Customer Added.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:06 pm</td>
+				<td>
+						Toast: Success - Contactinfo added successfully
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="5"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Get_the_customer_info and compare given details agains showing</p>
+							<p class="duration text-sm">0h 0m 12s+659ms</p>
+							<span class="datetime">18:07:12 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Get_the_customer_info and compare given details agains showing</h5>
+									<span class='badge badge-success'>01.15.2026 18:07:12</span>
+									<span class='badge badge-danger'>01.15.2026 18:07:24</span>
+									<span class='badge badge-default'>0h 0m 12s+659ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:14 pm</td>
+				<td>
+						Select company to view the contact details
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:22 pm</td>
+				<td>
+						get the infomation[Leads/Customer default, Laraveltest D434, AutomationR355, Team S620, 9787923422, 7873486642, blindmatrixpvtltd@gmail, Faulkner Drive, Bletchley, Milton Keynes, Virginia, MK3 6FB]
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:22 pm</td>
+				<td>
+						get the infomation from property file[Leads/Customer default, Laraveltest D434, AutomationR355, Team S620, 9787923422, 7873486642, blindmatrixpvtltd@gmail, Faulkner Drive, Bletchley, Milton Keynes, Virginia, MK3 6FB]
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:22 pm</td>
+				<td>
+						Leads/Customer default----Leads/Customer default
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:22 pm</td>
+				<td>
+						Laraveltest D434----Laraveltest D434
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:22 pm</td>
+				<td>
+						AutomationR355----AutomationR355
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:22 pm</td>
+				<td>
+						Team S620----Team S620
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:22 pm</td>
+				<td>
+						9787923422----9787923422
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:22 pm</td>
+				<td>
+						7873486642----7873486642
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:22 pm</td>
+				<td>
+						blindmatrixpvtltd@gmail----blindmatrixpvtltd@gmail
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:22 pm</td>
+				<td>
+						Faulkner Drive----Faulkner Drive
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:22 pm</td>
+				<td>
+						Bletchley----Bletchley
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:22 pm</td>
+				<td>
+						Milton Keynes----Milton Keynes
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:22 pm</td>
+				<td>
+						Virginia----Virginia
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:22 pm</td>
+				<td>
+						MK3 6FB----MK3 6FB
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:24 pm</td>
+				<td>
+						navigate to back
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="6"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Edit contact from three dot</p>
+							<p class="duration text-sm">0h 0m 11s+105ms</p>
+							<span class="datetime">18:07:24 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Edit contact from three dot</h5>
+									<span class='badge badge-success'>01.15.2026 18:07:24</span>
+									<span class='badge badge-danger'>01.15.2026 18:07:35</span>
+									<span class='badge badge-default'>0h 0m 11s+105ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:25 pm</td>
+				<td>
+						click the three dot to view the contact
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:25 pm</td>
+				<td>
+						click the edit contact button to edit the contact
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						get the infomation[Leads/Customer default, Laraveltest D434, AutomationR355, Team S620, 9787923422, 7873486642, blindmatrixpvtltd@gmail, Faulkner Drive, Bletchley, Milton Keynes, Virginia, MK3 6FB, Leads/Customer default, Laraveltest D434, AutomationR355, Team S620, 9787923422, 7873486642, blindmatrixpvtltd@gmail, Faulkner Drive, Bletchley, Milton Keynes, Virginia, MK3 6FB]
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						get the infomation from property file[Leads/Customer default, Laraveltest D434, AutomationR355, Team S620, 9787923422, 7873486642, blindmatrixpvtltd@gmail, Faulkner Drive, Bletchley, Milton Keynes, Virginia, MK3 6FB, Leads/Customer default, Laraveltest D434, AutomationR355, Team S620, 9787923422, 7873486642, blindmatrixpvtltd@gmail, Faulkner Drive, Bletchley, Milton Keynes, Virginia, MK3 6FB]
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						Leads/Customer default----Leads/Customer default
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						Laraveltest D434----Laraveltest D434
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						AutomationR355----AutomationR355
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						Team S620----Team S620
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						9787923422----9787923422
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						7873486642----7873486642
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						blindmatrixpvtltd@gmail----blindmatrixpvtltd@gmail
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						Faulkner Drive----Faulkner Drive
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						Bletchley----Bletchley
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						Milton Keynes----Milton Keynes
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						Virginia----Virginia
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						MK3 6FB----MK3 6FB
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						Leads/Customer default----Leads/Customer default
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						Laraveltest D434----Laraveltest D434
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						AutomationR355----AutomationR355
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						Team S620----Team S620
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						9787923422----9787923422
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						7873486642----7873486642
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						blindmatrixpvtltd@gmail----blindmatrixpvtltd@gmail
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						Faulkner Drive----Faulkner Drive
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						Bletchley----Bletchley
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						Milton Keynes----Milton Keynes
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						Virginia----Virginia
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:33 pm</td>
+				<td>
+						MK3 6FB----MK3 6FB
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:35 pm</td>
+				<td>
+						navigate to back
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="7"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Edit_Account</p>
+							<p class="duration text-sm">0h 0m 7s+932ms</p>
+							<span class="datetime">18:07:35 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Edit_Account</h5>
+									<span class='badge badge-success'>01.15.2026 18:07:35</span>
+									<span class='badge badge-danger'>01.15.2026 18:07:43</span>
+									<span class='badge badge-default'>0h 0m 7s+932ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:36 pm</td>
+				<td>
+						Clicked on account page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:36 pm</td>
+				<td>
+						On the correct page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:38 pm</td>
+				<td>
+						Company name matches: Laraveltest D434
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:38 pm</td>
+				<td>
+						Clicked on company name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:39 pm</td>
+				<td>
+						Edited account ref
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:39 pm</td>
+				<td>
+						Clicked on account ref edit button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:39 pm</td>
+				<td>
+						Clicked on edit save button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:40 pm</td>
+				<td>
+						Accout ref edited successfully
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/Accout ref edit.png' src='D:\Automation test\testing_team_automation_code/screenshots/Accout ref edit.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:40 pm</td>
+				<td>
+						Toast: Success - Account ref updated successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:42 pm</td>
+				<td>
+						Edited company name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:42 pm</td>
+				<td>
+						Company name updated successfully: Laraveltest D434 Blind
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:42 pm</td>
+				<td>
+						Account ref updated successfully: ACCOUNT JL968BM
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:43 pm</td>
+				<td>
+						Accout edited successfully
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/Accout edit.png' src='D:\Automation test\testing_team_automation_code/screenshots/Accout edit.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:43 pm</td>
+				<td>
+						Toast: Success - updated successfully
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="8"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Add new customer information without account</p>
+							<p class="duration text-sm">0h 0m 11s+497ms</p>
+							<span class="datetime">18:07:46 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Add new customer information without account</h5>
+									<span class='badge badge-success'>01.15.2026 18:07:46</span>
+									<span class='badge badge-danger'>01.15.2026 18:07:58</span>
+									<span class='badge badge-default'>0h 0m 11s+497ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:49 pm</td>
+				<td>
+						Click the add button to open the new contact page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:49 pm</td>
+				<td>
+						Click the contact button to open the new contact page
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:50 pm</td>
+				<td>
+						Add Customer page is displayed successfully: Add New Contact
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:50 pm</td>
+				<td>
+						Enter the first name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:50 pm</td>
+				<td>
+						Firstname Firstcharater change to upper case
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:50 pm</td>
+				<td>
+						Enter the last name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:52 pm</td>
+				<td>
+						lastname Firstcharater not change to upper case
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:52 pm</td>
+				<td>
+						Enter invalid mail id error shown:*Enter valid E-mail
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:52 pm</td>
+				<td>
+						Clear the invalid mail
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:52 pm</td>
+				<td>
+						Enter valid Mail id
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:52 pm</td>
+				<td>
+						Enter invalid text not a number enter to check error message showing or not
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:53 pm</td>
+				<td>
+						ErroR showns: *Only number is allowed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:53 pm</td>
+				<td>
+						Clear the invalid text in phone text box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:53 pm</td>
+				<td>
+						Enter valid phone number
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:53 pm</td>
+				<td>
+						Enter invalid text not a number enter to check error message showing or not
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:53 pm</td>
+				<td>
+						if enter alphapate in mobile field ErroR showns: *Only number is allowed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:53 pm</td>
+				<td>
+						Clear the invalid text in mobile text box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:53 pm</td>
+				<td>
+						Enter the mobile nuber after clear invalid mobile number
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:53 pm</td>
+				<td>
+						click the defcontact
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:53 pm</td>
+				<td>
+						Default contact selected succesfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:53 pm</td>
+				<td>
+						Select Address Type
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:53 pm</td>
+				<td>
+						Enter the Address1 in text box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:54 pm</td>
+				<td>
+						Enter the Address2 in text box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:54 pm</td>
+				<td>
+						Enter the city in text box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:54 pm</td>
+				<td>
+						Click zipcode search field
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:54 pm</td>
+				<td>
+						Click the state field
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:54 pm</td>
+				<td>
+						Enter the desierd state
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>6:07:54 pm</td>
+				<td>
+						currency shown; GBP(£)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:55 pm</td>
+				<td>
+						contact without account Added
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/ without account.png' src='D:\Automation test\testing_team_automation_code/screenshots/ without account.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:55 pm</td>
+				<td>
+						Toast: Success - Contactinfo added successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:57 pm</td>
+				<td>
+						click the three dot to view the contact
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:57 pm</td>
+				<td>
+						View account button is disabled when add new contact without account
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:58 pm</td>
+				<td>
+						Newly added contact without account deleted
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/Newly added contact without account deleted.png' src='D:\Automation test\testing_team_automation_code/screenshots/Newly added contact without account deleted.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:58 pm</td>
+				<td>
+						Toast: Success - Deleted Successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:07:58 pm</td>
+				<td>
+						Newly added contact without account deleted successfully
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="9"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Global delete contact</p>
+							<p class="duration text-sm">0h 0m 13s+519ms</p>
+							<span class="datetime">18:07:58 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Global delete contact</h5>
+									<span class='badge badge-success'>01.15.2026 18:07:58</span>
+									<span class='badge badge-danger'>01.15.2026 18:08:11</span>
+									<span class='badge badge-default'>0h 0m 13s+519ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:08:02 pm</td>
+				<td>
+						Total record before deleting the contact: 4542
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:08:02 pm</td>
+				<td>
+						Select the contact to delete using global delete
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:08:04 pm</td>
+				<td>
+						click the three dot to delete the contact
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:08:05 pm</td>
+				<td>
+						contact deleted using global delete
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/contact deleted using global delete.png' src='D:\Automation test\testing_team_automation_code/screenshots/contact deleted using global delete.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:08:05 pm</td>
+				<td>
+						Toast: Success - Deleted Successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:08:11 pm</td>
+				<td>
+						Total record after deleting the contact: 4541
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:08:11 pm</td>
+				<td>
+						Total record count decreased by one after deleting the contact
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>6:08:11 pm</td>
+				<td>
+						End Time :15-January-2026 6:08 PM
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+			</ul>
+		</div>
+	</div>
+	<div class="test-content scrollable">
+		<div class="test-content-tools">
+			<ul>
+				<li>
+					<a class="back-to-test" href="javascript:void(0)">
+					<i class="fa fa-arrow-left"></i>
+					</a>
+				</li>
+			</ul>
+		</div>
+		<div class="test-content-detail">
+			<div class="detail-body"></div>
+		</div>
+	</div>
+</div>                    <!-- dashboard -->
+<div class="container-fluid p-4 dashboard-view">
+	<div class="row">
+		<div class="col-md-6">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Tests</h6>
+				</div>
+				<div class="card-body">
+					<div class="">
+						<canvas id='parent-analysis' width='115' height='90'></canvas>
+					</div>
+				</div>
+				<div class="card-footer">
+					<div><small data-tooltip='100%'>
+						<b>9</b> tests passed
+						</small>
+					</div>
+					<div>
+						<small data-tooltip='0%'><b>0</b> tests failed, 
+						<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+						</small>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col-md-6">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Log events</h6>
+				</div>
+				<div class="card-body">
+					<div class="">
+						<canvas id='events-analysis' width='115' height='90'></canvas>
+					</div>
+				</div>
+				<div class="card-footer">
+					<div><small data-tooltip='55.294%'><b>94</b> events passed</small></div>
+					<div>
+						<small data-tooltip='0%'><b>0</b> events failed, 
+						<b data-tooltip='44.706%'>76</b> others
+						</small>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="row">
+		<div class="col-md-3">
+			<div class="card">
+				<div class="card-body box-height-150">
+					<div class="media justify-content-between">
+						<div class="card-header">
+							<h6 class="card-title">Tests</h6>
+							<h2 class="font-size-28 font-weight-light mt-3">9</h2>
+							<span class="text-semibold text-success font-size-15">
+							<i class="ti-arrow-up font-size-11"></i> 
+							<span>100.00%</span>
+							</span>
+						</div>
+						<div class="align-self-end">
+							<i class="fa fa-align-left font-size-70 opacity-01"></i>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col-md-3">
+			<div class="card">
+				<div class="card-body box-height-150">
+					<div class="media justify-content-between">
+						<div class="card-header">
+							<h6 class="card-title">Start</h6>
+							<h4 class="font-weight-light mt-4">15/01/2026 06:05:41 pm</h4>
+							<span class="text-semibold text-success font-size-15">
+						</div>
+						<div class="align-self-end">
+							<i class="fa fa-clock-o font-size-70 text-success opacity-01"></i>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col-md-3">
+			<div class="card">
+				<div class="card-body box-height-150">
+					<div class="media justify-content-between">
+						<div class="card-header">
+							<h6 class="card-title">Duration</h6>
+							<h4 class="font-weight-light mt-4">0h 2m 30s+71ms</h4>
+							<span class="text-semibold font-size-15">
+						</div>
+						<div class="align-self-end">
+							<i class="fa fa-clock-o font-size-70 opacity-01"></i>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="row">
+		<div class="col-md-12">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Timeline</h6>
+				</div>
+				<div class="card-body">
+					<div class="">
+						<canvas id="timeline" height="120"></canvas>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="row">
+		<div class="col-md-4">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Environment</h6>
+				</div>
+				<div class="table-overflow">
+					<table class="table table-sm">
+						<thead>
+							<tr class="bg-gray">
+								<th>Name</th>
+								<th>Value</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>Environment</td>
+								<td>QA</td>
+							</tr>
+							<tr>
+								<td>Tester</td>
+								<td>Santhosh</td>
+							</tr>
+							<tr>
+								<td>OS</td>
+								<td>Windows 11</td>
+							</tr>
+							<tr>
+								<td>OS Version</td>
+								<td>10.0</td>
+							</tr>
+							<tr>
+								<td>Java Version</td>
+								<td>21.0.8</td>
+							</tr>
+							<tr>
+								<td>Environment</td>
+								<td>QA</td>
+							</tr>
+							<tr>
+								<td>Tester</td>
+								<td>Santhosh</td>
+							</tr>
+							<tr>
+								<td>OS</td>
+								<td>Windows 11</td>
+							</tr>
+							<tr>
+								<td>OS Version</td>
+								<td>10.0</td>
+							</tr>
+							<tr>
+								<td>Java Version</td>
+								<td>21.0.8</td>
+							</tr>
+							<tr>
+								<td>User</td>
+								<td>Shift2</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<script>
+	var statusGroup = {
+	    parentCount: 9,
+		passParent: 9,
+		failParent: 0,
+		fatalParent: 0,
+		errorParent: 0,
+		warningParent: 0,
+		skipParent: 0,
+		exceptionsParent: 0,
+		childCount: 0,
+		passChild: 0,
+		failChild: 0,
+		fatalChild: 0,
+		errorChild: 0,
+		warningChild: 0,
+		skipChild: 0,
+		infoChild: 0,
+		debugChild: 0,
+		exceptionsChild: 0,
+		grandChildCount: 0,
+		passGrandChild: 0,
+		failGrandChild: 0,
+		fatalGrandChild: 0,
+		errorGrandChild: 0,
+		warningGrandChild: 0,
+		skipGrandChild: 0,
+		infoGrandChild: 0,
+		debugGrandChild: 0,
+		exceptionsGrandChild: 0,
+		eventsCount: 170,
+		passEvents: 94,
+		failEvents: 0,
+		fatalEvents: 0,
+		errorEvents: 0,
+		warningEvents: 0,
+		skipEvents: 0,
+		infoEvents: 76,
+		debugEvents: 0,
+		exceptionsEvents: 0
+	};
+</script>
+<script>
+	var timeline = {
+	        "Login the page with valid values":6.555,"Add_new_account":16.182,"Click view account button and verify the company name and account ref":15.938,"Add new customer information":33.688,"Get_the_customer_info and compare given details agains showing":12.659,"Edit contact from three dot":11.105,"Edit_Account":7.932,"Add new customer information without account":11.497,"Global delete contact":13.519
+	};
+</script>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ac7abbc71b4bb073da00153a5a3fdbcfe0c95e2a/spark/js/spark-script.js"></script>
+<script type="text/javascript">
+
+
+</script></body>
+</html>

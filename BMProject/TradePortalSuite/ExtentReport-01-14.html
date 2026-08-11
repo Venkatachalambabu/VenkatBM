@@ -1,0 +1,2234 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Automation Report</title>
+        <link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+        <link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+	    <link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@6fbbd1c32fbc2463d026da5c6ce2e9eef0d29512/spark/css/spark-style.css" rel="stylesheet" />
+        <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<style type="text/css">
+
+</style></head>    <script src="https://cdn.rawgit.com/extent-framework/extent-github-cdn/7cc78ce/spark/js/jsontree.js"></script>
+<body class="spa -report dark">
+    <div class="app header-dark side-nav-folded">
+        <div class="layout">
+<div class="header navbar">
+    <div class="vheader">
+        <div class="nav-logo">
+          <a href="#">
+            <div class="logo logo-dark" style="background-image: url('https://cdn.rawgit.com/extent-framework/extent-github-cdn/d74480e/commons/img/logo.png')"></div>
+            <div class="logo logo-white" style="background-image: url('https://cdn.rawgit.com/extent-framework/extent-github-cdn/d74480e/commons/img/logo.png')"></div>
+          </a>
+        </div>
+        <ul class="nav-left">
+          <li class="search-box">
+            <a class="search-toggle" href="javascript:void(0);">
+              <i class="search-icon fa fa-search"></i>
+              <i class="search-icon-close fa fa-close"></i>
+            </a>
+          </li>
+          <li class="search-input">
+            <input id="search-tests" class="form-control" type="text" placeholder="Type to search...">
+          </li>
+        </ul>
+        <ul class="nav-right">
+          <li class="m-r-10">
+            <a href="#">
+              <span class="badge badge-primary">TradePortalSuite Results</span>
+            </a>
+          </li>
+            <li class="m-r-10">
+                <a href="#">
+                    <span class="badge badge-primary">14/01/2026 08:17:23 pm</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+</div><div class="side-nav">
+  <div class="side-nav-inner">
+    <ul class="side-nav-menu scrollable">
+      <li class="nav-item dropdown" onclick="toggleView('test-view')">
+        <a id="nav-test" class="dropdown-toggle" href="index.html">
+          <span class="icon-holder">
+            <i class="fa fa-align-left"></i>
+          </span>
+          <span class="title">Tests</span>
+        </a>
+      </li>
+            <li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+        <a id="nav-dashboard" class="dropdown-toggle" href="dashboard.html">
+          <span class="icon-holder">
+            <i class="fa fa-bar-chart"></i>
+          </span>
+          <span class="title">Dashboard</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>            <div class="vcontainer">
+                <div class="main-content">
+<div class="test-wrapper row test-view">
+	<div class="test-list">
+		<div class="test-list-tools">
+			<ul class="tools pull-left">
+				<li>
+					<a href="">
+					<span class="font-size-14">Tests</span>
+					</a>
+				</li>
+			</ul>
+			<ul class="tools text-right">
+				<li class="user-profile dropdown dropdown-animated scale-left">
+					<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+					<i class="fa fa-exclamation-circle"></i>
+					</a>
+					<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+						<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success pull-right"></span></a>
+						<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger pull-right"></span></a>
+						
+						
+						<a class="dropdown-item" status="warning" href="#"><span>Warning</span><span class="status warning pull-right"></span></a>
+						
+						<div class="dropdown-divider"></div>
+						<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+					</ul>
+				</li>
+			</ul>
+		</div>
+		<div class="test-list-wrapper scrollable">
+			<ul class="test-list-item">
+				<li class="test-item"  status="pass" test-id="1"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Login the page with valid values</p>
+							<p class="duration text-sm">0h 0m 7s+324ms</p>
+							<span class="datetime">20:17:24 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Login the page with valid values</h5>
+									<span class='badge badge-success'>01.14.2026 20:17:24</span>
+									<span class='badge badge-danger'>01.14.2026 20:17:31</span>
+									<span class='badge badge-default'>0h 0m 7s+324ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:17:24 pm</td>
+				<td>
+						URL :https://blindmatrix.in/testingsource/login
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:17:24 pm</td>
+				<td>
+						Start Time :14-January-2026 8:17 PM
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:17:24 pm</td>
+				<td>
+						Enter the company name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:17:24 pm</td>
+				<td>
+						Enter the user name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:17:24 pm</td>
+				<td>
+						Click the login Button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:17:28 pm</td>
+				<td>
+						License popup not found
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:17:28 pm</td>
+				<td>
+						Expected dP opened: AQBLINDS
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:17:28 pm</td>
+				<td>
+						Login successful
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/Login Successfully AQBLINDS.png' src='D:\Automation test\testing_team_automation_code/screenshots/Login Successfully AQBLINDS.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:17:31 pm</td>
+				<td>
+						Login successful
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/Login Successful.png' src='D:\Automation test\testing_team_automation_code/screenshots/Login Successful.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:17:31 pm</td>
+				<td>
+						Click the login Button
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="warning" test-id="2"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar warning-bg">
+						<i class="fa fa-warning text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Search and Add Trade Users</p>
+							<p class="duration text-sm">0h 1m 46s+519ms</p>
+							<span class="datetime">20:17:35 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-warning">Search and Add Trade Users</h5>
+									<span class='badge badge-success'>01.14.2026 20:17:35</span>
+									<span class='badge badge-danger'>01.14.2026 20:19:22</span>
+									<span class='badge badge-default'>0h 1m 46s+519ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:17:36 pm</td>
+				<td>
+						Settings window opened in new tab
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:17:46 pm</td>
+				<td>
+						Clicked Trade User Setup link
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>8:17:52 pm</td>
+				<td>
+						Trade user not found: Test
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:17:52 pm</td>
+				<td>
+						Clicked 'Add Trade User' button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:17:53 pm</td>
+				<td>
+						Add New Company clicked
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:17:53 pm</td>
+				<td>
+						Entered company name: Laraveltest P680
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:17:54 pm</td>
+				<td>
+						Entered zipcode: MK3
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:17:54 pm</td>
+				<td>
+						Clicked on zipcode search button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:17:54 pm</td>
+				<td>
+						Entered address1: chennai
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:17:54 pm</td>
+				<td>
+						Entered address2: nandhanam
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:17:54 pm</td>
+				<td>
+						Entered state: Virginia
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:17:54 pm</td>
+				<td>
+						Entered city: tamilnadu
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:17:54 pm</td>
+				<td>
+						Clicked on account save button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:17:55 pm</td>
+				<td>
+						New Account added successfully
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/New Account added successfully.png' src='D:\Automation test\testing_team_automation_code/screenshots/New Account added successfully.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:17:55 pm</td>
+				<td>
+						Toast: Success - Added Successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:17:55 pm</td>
+				<td>
+						Generated company name is : Laraveltest P681
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:17:55 pm</td>
+				<td>
+						Using decremented company for UI → Laraveltest P680
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:17:55 pm</td>
+				<td>
+						Stored company in TradeUser.properties → Laraveltest P680
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:02 pm</td>
+				<td>
+						Company Selected → Laraveltest P680
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:02 pm</td>
+				<td>
+						Clicked First Name field to open Add User modal
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:03 pm</td>
+				<td>
+						Clicked 'Add User' to open new customer modal
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:04 pm</td>
+				<td>
+						Add Customer page is displayed successfully: Add New Contact
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:11 pm</td>
+				<td>
+						Select salutation
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:11 pm</td>
+				<td>
+						Enter the first name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:11 pm</td>
+				<td>
+						Firstname Firstcharater change to upper case
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:11 pm</td>
+				<td>
+						Enter the last name
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:11 pm</td>
+				<td>
+						lastname Firstcharater change to upper case
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:14 pm</td>
+				<td>
+						lastname Firstcharater not change to upper case
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:14 pm</td>
+				<td>
+						Enter invalid mail id error shown:*Enter valid E-mail
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:14 pm</td>
+				<td>
+						Clear the invalid mail
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:14 pm</td>
+				<td>
+						Enter valid Mail id
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:14 pm</td>
+				<td>
+						Enter invalid text not a number enter to check error message showing or not
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:14 pm</td>
+				<td>
+						ErroR showns: *Only number is allowed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:14 pm</td>
+				<td>
+						Clear the invalid text in phone text box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:14 pm</td>
+				<td>
+						Enter valid phone number
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:15 pm</td>
+				<td>
+						Enter invalid text not a number enter to check error message showing or not
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:15 pm</td>
+				<td>
+						if enter alphapate in mobile field ErroR showns: *Only number is allowed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:15 pm</td>
+				<td>
+						Clear the invalid text in mobile text box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:15 pm</td>
+				<td>
+						Enter the mobile nuber after clear invalid mobile number
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:18 pm</td>
+				<td>
+						click the defcontact
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:18 pm</td>
+				<td>
+						Default contact selected succesfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:18 pm</td>
+				<td>
+						Company field not displayed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:18 pm</td>
+				<td>
+						Select Address Type
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:18 pm</td>
+				<td>
+						Enter the Address1 in text box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:18 pm</td>
+				<td>
+						Enter the Address2 in text box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:18 pm</td>
+				<td>
+						Enter the city in text box
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:22 pm</td>
+				<td>
+						Click zipcode search field
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:22 pm</td>
+				<td>
+						Click the state field
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:22 pm</td>
+				<td>
+						Enter the desierd state
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:22 pm</td>
+				<td>
+						currency shown; GBP(£)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:22 pm</td>
+				<td>
+						Entered multiline text in Multiple Line field
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:23 pm</td>
+				<td>
+						Selected radio button in Radio Button field
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:24 pm</td>
+				<td>
+						Click the save button to save the customer information
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:25 pm</td>
+				<td>
+						New Customer Added successfully
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/New Customer Added.png' src='D:\Automation test\testing_team_automation_code/screenshots/New Customer Added.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:25 pm</td>
+				<td>
+						Toast: Success - Contactinfo added successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:25 pm</td>
+				<td>
+						New customer info added
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:25 pm</td>
+				<td>
+						Clicked outside modal to close it
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:25 pm</td>
+				<td>
+						Using Name → AutomationC219 Team Z612
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:29 pm</td>
+				<td>
+						Login details saved → Testing316
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:29 pm</td>
+				<td>
+						Stored TradeUser.properties VERIFIED → AutomationC219 Team Z612 | Testing316
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:37 pm</td>
+				<td>
+						Clicked logout button profile menu
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:37 pm</td>
+				<td>
+						Logout successful, preparing to close tab...
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:40 pm</td>
+				<td>
+						Switched to previous tab :https://blindmatrix.in/testingsource/login?returnUrl=%2Fdashboard
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:50 pm</td>
+				<td>
+						Navigated to the trade user portal successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:50 pm</td>
+				<td>
+						Logging into Trade User Portal to verify job creation
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:50 pm</td>
+				<td>
+						Opened Trade User Portal login page in new tab
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:50 pm</td>
+				<td>
+						Switched to Trade User portal tab
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:50 pm</td>
+				<td>
+						Entered login credentials for user: Testing316
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:51 pm</td>
+				<td>
+						Clicked login button
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:54 pm</td>
+				<td>
+						Clicked dashboard's dropdown list
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:54 pm</td>
+				<td>
+						Dropdown Option captured: Default View
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:54 pm</td>
+				<td>
+						Dropdown Option captured: Marketing Dashboard
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:55 pm</td>
+				<td>
+						Dropdown Option captured: Appointments
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:55 pm</td>
+				<td>
+						Dropdown Option captured: Accounts
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:55 pm</td>
+				<td>
+						Dropdown Option captured: Accounting Dashboard
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:56 pm</td>
+				<td>
+						Dropdown Option captured: This week appointments
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:18:56 pm</td>
+				<td>
+						Dropdown Option captured: List by Product
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:56 pm</td>
+				<td>
+						✅ Total dropdown options found: 7
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:18:56 pm</td>
+				<td>
+						📋 Dropdown values: [Default View, Marketing Dashboard, Appointments, Accounts, Accounting Dashboard, This week appointments, List by Product]
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:19:04 pm</td>
+				<td>
+						All jobs button clicked successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:17 pm</td>
+				<td>
+						Fetched total record count: 0
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:19:17 pm</td>
+				<td>
+						✅ Total record count saved in TradeUser.properties: 0
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:19:20 pm</td>
+				<td>
+						Clicked plus button to add new job
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:22 pm</td>
+				<td>
+						Extracted job reference: AutomationC219 Team Z612-Laraveltest P680
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:22 pm</td>
+				<td>
+						Parsed Firstname: Z612
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:22 pm</td>
+				<td>
+						Parsed Lastname: AutomationC219 Team
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:22 pm</td>
+				<td>
+						Parsed Company: Laraveltest P680
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:19:22 pm</td>
+				<td>
+						Job details are displayed correctly: AutomationC219 Team Z612-Laraveltest P680
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="3"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Blind fabric product ordering</p>
+							<p class="duration text-sm">0h 1m 56s+671ms</p>
+							<span class="datetime">20:19:22 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Blind fabric product ordering</h5>
+									<span class='badge badge-success'>01.14.2026 20:19:22</span>
+									<span class='badge badge-danger'>01.14.2026 20:21:19</span>
+									<span class='badge badge-default'>0h 1m 56s+671ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:22 pm</td>
+				<td>
+						Product grouping available
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:23 pm</td>
+				<td>
+						Select the product from product selector:Vertical Blinds
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:19:24 pm</td>
+				<td>
+						Selected product open successfullyVertical Blinds Info
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:24 pm</td>
+				<td>
+						---- Checking supplier: Louvolite ----
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:25 pm</td>
+				<td>
+						Expected groups for Louvolite: [Pricing Band LOUV]
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:25 pm</td>
+				<td>
+						Actual groups on UI: [Pricing Band LOUV]
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:19:25 pm</td>
+				<td>
+						Price groups correctly filtered for supplier: Louvolite
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:25 pm</td>
+				<td>
+						---- Checking supplier: Master Blinds ----
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:26 pm</td>
+				<td>
+						Expected groups for Master Blinds: [Benthin_V_Band A, Benthin_V_Band B, Benthin_V_Band C, Benthin_V_Band D, Benthin_V_Band E, Benthin_V_Band F, Benthin_V_Band G, Vogue_V_Band A, Vogue_V_Band B, Vogue_V_Band C, Vogue_V_Band D, Vogue_V_Band E, Vogue_V_Band F, Vogue_V_Band G]
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:26 pm</td>
+				<td>
+						Actual groups on UI: [Benthin_V_Band A, Benthin_V_Band B, Benthin_V_Band C, Benthin_V_Band D, Benthin_V_Band E, Benthin_V_Band F, Benthin_V_Band G, Vogue_V_Band A, Vogue_V_Band B, Vogue_V_Band C, Vogue_V_Band D, Vogue_V_Band E, Vogue_V_Band F, Vogue_V_Band G]
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:19:26 pm</td>
+				<td>
+						Price groups correctly filtered for supplier: Master Blinds
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:27 pm</td>
+				<td>
+						Selected Unit Type: mm
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:29 pm</td>
+				<td>
+						Entered the quantity: 2
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:29 pm</td>
+				<td>
+						Selected Supplier: Master Blinds
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:36 pm</td>
+				<td>
+						Select the list option -- Blind or Recess
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:36 pm</td>
+				<td>
+						First option selected: Blind
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:36 pm</td>
+				<td>
+						Select the single  option-- [Blind] in Blind or Recess
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:36 pm</td>
+				<td>
+						Selected  options for the field: Blind or Recess
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:36 pm</td>
+				<td>
+						Selected option visible in the field: 'Blind' | Field text: 'Blind' | Blind or Recess
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:19:36 pm</td>
+				<td>
+						All selected options are visible in the field: [Blind] | Field text: 'Blind' | Blind or Recess
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:19:38 pm</td>
+				<td>
+						alphapets not allowed in width field
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:19:39 pm</td>
+				<td>
+						alphapets not allowed in width field
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:41 pm</td>
+				<td>
+						Selected Pricing Group: Select
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:45 pm</td>
+				<td>
+						Select the list option -- Control Side
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:45 pm</td>
+				<td>
+						First option selected: Left
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:46 pm</td>
+				<td>
+						Select the single  option-- [Left] in Control Side
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:46 pm</td>
+				<td>
+						Selected  options for the field: Control Side
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:46 pm</td>
+				<td>
+						Selected option visible in the field: 'Left' | Field text: 'Left' | Control Side
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:19:46 pm</td>
+				<td>
+						All selected options are visible in the field: [Left] | Field text: 'Left' | Control Side
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:52 pm</td>
+				<td>
+						Select the list option -- Headrail System
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:53 pm</td>
+				<td>
+						Select the mutli option-- [Vogue Headrail_White] in Headrail System
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:53 pm</td>
+				<td>
+						Selected  options for the field: Headrail System
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:53 pm</td>
+				<td>
+						Selected option visible in the field: 'Vogue Headrail_White' | Field text: 'Vogue Headrail_White' | Headrail System
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:19:53 pm</td>
+				<td>
+						All selected options are visible in the field: [Vogue Headrail_White] | Field text: 'Vogue Headrail_White' | Headrail System
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:59 pm</td>
+				<td>
+						Select the list option -- Stacking Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:59 pm</td>
+				<td>
+						First option selected: R_H Stack
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:59 pm</td>
+				<td>
+						Select the single  option-- [R_H Stack] in Stacking Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:59 pm</td>
+				<td>
+						Selected  options for the field: Stacking Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:19:59 pm</td>
+				<td>
+						Selected option visible in the field: 'R_H Stack' | Field text: 'R_H Stack' | Stacking Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:19:59 pm</td>
+				<td>
+						All selected options are visible in the field: [R_H Stack] | Field text: 'R_H Stack' | Stacking Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:06 pm</td>
+				<td>
+						Select the list option -- Manual Control Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:06 pm</td>
+				<td>
+						First option selected: R_H Cord and Chain _ Plastic White
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:06 pm</td>
+				<td>
+						Select the single  option-- [R_H Cord and Chain _ Plastic White] in Manual Control Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:06 pm</td>
+				<td>
+						Selected  options for the field: Manual Control Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:06 pm</td>
+				<td>
+						Selected option visible in the field: 'R_H Cord and Chain _ Plastic White' | Field text: 'R_H Cord and Chain _ Plastic White' | Manual Control Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:20:06 pm</td>
+				<td>
+						All selected options are visible in the field: [R_H Cord and Chain _ Plastic White] | Field text: 'R_H Cord and Chain _ Plastic White' | Manual Control Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:12 pm</td>
+				<td>
+						Select the list option -- CBL Manual Control Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:12 pm</td>
+				<td>
+						First option selected: R_H Cord and Chain _ Plastic White
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:13 pm</td>
+				<td>
+						Select the single  option-- [R_H Cord and Chain _ Plastic White] in CBL Manual Control Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:13 pm</td>
+				<td>
+						Selected  options for the field: CBL Manual Control Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:13 pm</td>
+				<td>
+						Selected option visible in the field: 'R_H Cord and Chain _ Plastic White' | Field text: 'R_H Cord and Chain _ Plastic White' | CBL Manual Control Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:20:13 pm</td>
+				<td>
+						All selected options are visible in the field: [R_H Cord and Chain _ Plastic White] | Field text: 'R_H Cord and Chain _ Plastic White' | CBL Manual Control Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:19 pm</td>
+				<td>
+						Select the list option -- Motor Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:19 pm</td>
+				<td>
+						Select the mutli option-- [R_H] in Motor Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:19 pm</td>
+				<td>
+						Selected  options for the field: Motor Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:20 pm</td>
+				<td>
+						Selected option visible in the field: 'R_H' | Field text: 'R_H' | Motor Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:20:20 pm</td>
+				<td>
+						All selected options are visible in the field: [R_H] | Field text: 'R_H' | Motor Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:26 pm</td>
+				<td>
+						Select the list option -- CBL Motor Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:26 pm</td>
+				<td>
+						Select the mutli option-- [R_H] in CBL Motor Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:26 pm</td>
+				<td>
+						Selected  options for the field: CBL Motor Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:26 pm</td>
+				<td>
+						Selected option visible in the field: 'R_H' | Field text: 'R_H' | CBL Motor Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:20:26 pm</td>
+				<td>
+						All selected options are visible in the field: [R_H] | Field text: 'R_H' | CBL Motor Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:33 pm</td>
+				<td>
+						Select the list option -- Fixing Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:33 pm</td>
+				<td>
+						First option selected: Top Fix _ Spring Bracket
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:33 pm</td>
+				<td>
+						Select the single  option-- [Top Fix _ Spring Bracket] in Fixing Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:33 pm</td>
+				<td>
+						Selected  options for the field: Fixing Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:33 pm</td>
+				<td>
+						Selected option visible in the field: 'Top Fix _ Spring Bracket' | Field text: 'Top Fix _ Spring Bracket' | Fixing Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:20:33 pm</td>
+				<td>
+						All selected options are visible in the field: [Top Fix _ Spring Bracket] | Field text: 'Top Fix _ Spring Bracket' | Fixing Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:39 pm</td>
+				<td>
+						Select the list option -- Hem Pocket Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:39 pm</td>
+				<td>
+						First option selected: Weights with Chain
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:40 pm</td>
+				<td>
+						Select the single  option-- [Weights with Chain] in Hem Pocket Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:40 pm</td>
+				<td>
+						Selected  options for the field: Hem Pocket Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:40 pm</td>
+				<td>
+						Selected option visible in the field: 'Weights with Chain' | Field text: 'Weights with Chain' | Hem Pocket Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:20:40 pm</td>
+				<td>
+						All selected options are visible in the field: [Weights with Chain] | Field text: 'Weights with Chain' | Hem Pocket Options
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:46 pm</td>
+				<td>
+						Select the list option -- Extras
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:46 pm</td>
+				<td>
+						Select the mutli option-- [Sloped Headrail] in Extras
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:46 pm</td>
+				<td>
+						Selected  options for the field: Extras
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:46 pm</td>
+				<td>
+						Selected option visible in the field: 'Sloped Headrail' | Field text: 'Sloped Headrail' | Extras
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:20:46 pm</td>
+				<td>
+						All selected options are visible in the field: [Sloped Headrail] | Field text: 'Sloped Headrail' | Extras
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:51 pm</td>
+				<td>
+						UI label not found: Color
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:51 pm</td>
+				<td>
+						Select the fabric field: Fabric
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:55 pm</td>
+				<td>
+						Select the fabric option
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:20:55 pm</td>
+				<td>
+						Select the first fabric option
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:21:03 pm</td>
+				<td>
+						Filled mandatory field: Fabric
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:21:03 pm</td>
+				<td>
+						Verifying all mandatory fields are filled
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:21:03 pm</td>
+				<td>
+						Selected Pricing Band: Vogue_V_Band A
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:21:19 pm</td>
+				<td>
+						Clicked the first product successfully
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="fail" test-id="4"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar fail-bg">
+						<i class="fa fa-times text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Validate Pricing Calculations</p>
+							<p class="duration text-sm">0h 2m 12s+320ms</p>
+							<span class="datetime">20:21:19 pm</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-fail">Validate Pricing Calculations</h5>
+									<span class='badge badge-success'>01.14.2026 20:21:19</span>
+									<span class='badge badge-danger'>01.14.2026 20:23:31</span>
+									<span class='badge badge-default'>0h 2m 12s+320ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:21:19 pm</td>
+				<td>
+						Extracted Net Price: 214.2
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:21:20 pm</td>
+				<td>
+						GST amount is correct. GST%: 20.0, Net: ₹214.2, GST: ₹42.84
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:21:20 pm</td>
+				<td>
+						Gross price is correct. Net: ₹214.2, GST: ₹42.84, Gross: ₹257.04
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:21:27 pm</td>
+				<td>
+						Save button after save and close is clicked successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:21:30 pm</td>
+				<td>
+						All jobs button clicked successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:21:30 pm</td>
+				<td>
+						clicked on the unsubmitted jobs
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:21:33 pm</td>
+				<td>
+						latest job clicked
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:21:33 pm</td>
+				<td>
+						switched to the new tab
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:21:43 pm</td>
+				<td>
+						Submit button clicked successfully!
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:21:44 pm</td>
+				<td>
+						Job reference number is available
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:21:44 pm</td>
+				<td>
+						Job reference number is: AQ6221
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:21:44 pm</td>
+				<td>
+						Stored jobrefno in TradeUser.properties: AQ6221
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:21:50 pm</td>
+				<td>
+						Clicked on All jobs
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:21:54 pm</td>
+				<td>
+						Job Ref No filter input visible without scrolling.
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:21:54 pm</td>
+				<td>
+						Entered job ref number directly: AQ6221
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:22:07 pm</td>
+				<td>
+						Save button clicked after copy job products
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:22:12 pm</td>
+				<td>
+						Account Manager dropdown is not available — Save button action skipped
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:22:14 pm</td>
+				<td>
+						All jobs button clicked successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:22:25 pm</td>
+				<td>
+						Save button clicked after copy job products
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:22:30 pm</td>
+				<td>
+						Account Manager dropdown is not available — Save button action skipped
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:22:34 pm</td>
+				<td>
+						All jobs button clicked successfully
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:22:36 pm</td>
+				<td>
+						Visible Tabs in the DOM:
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:22:37 pm</td>
+				<td>
+						Tab Name: Default View
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:22:38 pm</td>
+				<td>
+						Tab Name: Work In Progress
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:22:39 pm</td>
+				<td>
+						Tab Name: Quotation
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:22:40 pm</td>
+				<td>
+						Tab Name: Archived Jobs
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:22:45 pm</td>
+				<td>
+						Clicked Total Records
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:22:46 pm</td>
+				<td>
+						Updated total record count: 2
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:22:46 pm</td>
+				<td>
+						Updated total record count in TradeUser.properties: 2
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:22:54 pm</td>
+				<td>
+						latest job clicked
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:22:55 pm</td>
+				<td>
+						switched to the new tab
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:23:02 pm</td>
+				<td>
+						Submit button clicked successfully!
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:23:04 pm</td>
+				<td>
+						Job reference number is available
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:23:04 pm</td>
+				<td>
+						Job reference number is: AQ6222
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:23:04 pm</td>
+				<td>
+						Stored jobrefno in TradeUser.properties: AQ6222
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:23:09 pm</td>
+				<td>
+						Clicked on All jobs
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:23:12 pm</td>
+				<td>
+						Visible Tabs in the DOM:
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:23:13 pm</td>
+				<td>
+						Tab Name: Default View
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:23:13 pm</td>
+				<td>
+						Tab Name: Work In Progress
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:23:14 pm</td>
+				<td>
+						Tab Name: Quotation
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:23:15 pm</td>
+				<td>
+						Tab Name: Archived Jobs
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>8:23:21 pm</td>
+				<td>
+						Job Ref No filter input visible without scrolling.
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:23:21 pm</td>
+				<td>
+						Entered job ref number directly: AQ6222
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:23:23 pm</td>
+				<td>
+						Clicked job ref link; it opens in a new tab automatically
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:23:23 pm</td>
+				<td>
+						Switched to the new tab
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:23:27 pm</td>
+				<td>
+						Clicked on the billing address checkbox
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-times text-fail"></i></td>
+				<td>8:23:28 pm</td>
+				<td>
+						❌ Company Name mismatch. Expected: Laraveltest P677, Actual: Laraveltest P680
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/test-output/screenshots/CompanyName_Mismatch.png' src='D:\Automation test\testing_team_automation_code/screenshots/test-output/screenshots/CompanyName_Mismatch.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-times text-fail"></i></td>
+				<td>8:23:28 pm</td>
+				<td>
+						❌ First Name mismatch. Expected: AutomationH943, Actual: AutomationC219
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/test-output/screenshots/FirstName_Mismatch.png' src='D:\Automation test\testing_team_automation_code/screenshots/test-output/screenshots/FirstName_Mismatch.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-times text-fail"></i></td>
+				<td>8:23:28 pm</td>
+				<td>
+						❌ Last Name mismatch. Expected: Team O835, Actual: Team Z612
+						<img class='r-img' onerror='this.style.display="none"' data-featherlight='D:\Automation test\testing_team_automation_code/screenshots/test-output/screenshots/LastName_Mismatch.png' src='D:\Automation test\testing_team_automation_code/screenshots/test-output/screenshots/LastName_Mismatch.png'>
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:23:28 pm</td>
+				<td>
+						✅ Zipcode matches: MK3 6FB
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:23:28 pm</td>
+				<td>
+						✅ Address Line 1 matches: Faulkner Drive
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:23:28 pm</td>
+				<td>
+						✅ Address Line 2 matches: Bletchley
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:23:28 pm</td>
+				<td>
+						✅ City matches: Milton Keynes
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:23:30 pm</td>
+				<td>
+						✅ State matches: Virginia
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:23:30 pm</td>
+				<td>
+						✅ Phone Number matches: 9787923422
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:23:30 pm</td>
+				<td>
+						✅ Mobile Number matches: 7873486642
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:23:30 pm</td>
+				<td>
+						✅ Email matches: blindmatrixpvtltd@gmail
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>8:23:31 pm</td>
+				<td>
+						End Time :14-January-2026 8:23 PM
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+			</ul>
+		</div>
+	</div>
+	<div class="test-content scrollable">
+		<div class="test-content-tools">
+			<ul>
+				<li>
+					<a class="back-to-test" href="javascript:void(0)">
+					<i class="fa fa-arrow-left"></i>
+					</a>
+				</li>
+			</ul>
+		</div>
+		<div class="test-content-detail">
+			<div class="detail-body"></div>
+		</div>
+	</div>
+</div>                    <!-- dashboard -->
+<div class="container-fluid p-4 dashboard-view">
+	<div class="row">
+		<div class="col-md-6">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Tests</h6>
+				</div>
+				<div class="card-body">
+					<div class="">
+						<canvas id='parent-analysis' width='115' height='90'></canvas>
+					</div>
+				</div>
+				<div class="card-footer">
+					<div><small data-tooltip='50%'>
+						<b>2</b> tests passed
+						</small>
+					</div>
+					<div>
+						<small data-tooltip='25%'><b>1</b> tests failed, 
+						<b>0</b> skipped, <b data-tooltip='25%'>1</b> others
+						</small>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col-md-6">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Log events</h6>
+				</div>
+				<div class="card-body">
+					<div class="">
+						<canvas id='events-analysis' width='115' height='90'></canvas>
+					</div>
+				</div>
+				<div class="card-footer">
+					<div><small data-tooltip='35.802%'><b>87</b> events passed</small></div>
+					<div>
+						<small data-tooltip='1.235%'><b>3</b> events failed, 
+						<b data-tooltip='62.963%'>153</b> others
+						</small>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="row">
+		<div class="col-md-3">
+			<div class="card">
+				<div class="card-body box-height-150">
+					<div class="media justify-content-between">
+						<div class="card-header">
+							<h6 class="card-title">Tests</h6>
+							<h2 class="font-size-28 font-weight-light mt-3">4</h2>
+							<span class="text-semibold text-success font-size-15">
+							<i class="ti-arrow-up font-size-11"></i> 
+							<span>50.00%</span>
+							</span>
+						</div>
+						<div class="align-self-end">
+							<i class="fa fa-align-left font-size-70 opacity-01"></i>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col-md-3">
+			<div class="card">
+				<div class="card-body box-height-150">
+					<div class="media justify-content-between">
+						<div class="card-header">
+							<h6 class="card-title">Start</h6>
+							<h4 class="font-weight-light mt-4">14/01/2026 08:17:23 pm</h4>
+							<span class="text-semibold text-success font-size-15">
+						</div>
+						<div class="align-self-end">
+							<i class="fa fa-clock-o font-size-70 text-success opacity-01"></i>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col-md-3">
+			<div class="card">
+				<div class="card-body box-height-150">
+					<div class="media justify-content-between">
+						<div class="card-header">
+							<h6 class="card-title">Duration</h6>
+							<h4 class="font-weight-light mt-4">0h 6m 7s+573ms</h4>
+							<span class="text-semibold font-size-15">
+						</div>
+						<div class="align-self-end">
+							<i class="fa fa-clock-o font-size-70 opacity-01"></i>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="row">
+		<div class="col-md-12">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Timeline</h6>
+				</div>
+				<div class="card-body">
+					<div class="">
+						<canvas id="timeline" height="120"></canvas>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="row">
+		<div class="col-md-4">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Environment</h6>
+				</div>
+				<div class="table-overflow">
+					<table class="table table-sm">
+						<thead>
+							<tr class="bg-gray">
+								<th>Name</th>
+								<th>Value</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>Environment</td>
+								<td>QA</td>
+							</tr>
+							<tr>
+								<td>Tester</td>
+								<td>Santhosh</td>
+							</tr>
+							<tr>
+								<td>OS</td>
+								<td>Windows 11</td>
+							</tr>
+							<tr>
+								<td>OS Version</td>
+								<td>10.0</td>
+							</tr>
+							<tr>
+								<td>Java Version</td>
+								<td>21.0.8</td>
+							</tr>
+							<tr>
+								<td>Environment</td>
+								<td>QA</td>
+							</tr>
+							<tr>
+								<td>Tester</td>
+								<td>Santhosh</td>
+							</tr>
+							<tr>
+								<td>OS</td>
+								<td>Windows 11</td>
+							</tr>
+							<tr>
+								<td>OS Version</td>
+								<td>10.0</td>
+							</tr>
+							<tr>
+								<td>Java Version</td>
+								<td>21.0.8</td>
+							</tr>
+							<tr>
+								<td>User</td>
+								<td>Shift2</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<script>
+	var statusGroup = {
+	    parentCount: 4,
+		passParent: 2,
+		failParent: 1,
+		fatalParent: 0,
+		errorParent: 0,
+		warningParent: 1,
+		skipParent: 0,
+		exceptionsParent: 2,
+		childCount: 0,
+		passChild: 0,
+		failChild: 0,
+		fatalChild: 0,
+		errorChild: 0,
+		warningChild: 0,
+		skipChild: 0,
+		infoChild: 0,
+		debugChild: 0,
+		exceptionsChild: 0,
+		grandChildCount: 0,
+		passGrandChild: 0,
+		failGrandChild: 0,
+		fatalGrandChild: 0,
+		errorGrandChild: 0,
+		warningGrandChild: 0,
+		skipGrandChild: 0,
+		infoGrandChild: 0,
+		debugGrandChild: 0,
+		exceptionsGrandChild: 0,
+		eventsCount: 243,
+		passEvents: 87,
+		failEvents: 3,
+		fatalEvents: 0,
+		errorEvents: 0,
+		warningEvents: 1,
+		skipEvents: 0,
+		infoEvents: 152,
+		debugEvents: 0,
+		exceptionsEvents: 0
+	};
+</script>
+<script>
+	var timeline = {
+	        "Login the page with valid values":7.324,"Search and Add Trade Users":106.519,"Blind fabric product ordering":116.671,"Validate Pricing Calculations":132.32
+	};
+</script>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ac7abbc71b4bb073da00153a5a3fdbcfe0c95e2a/spark/js/spark-script.js"></script>
+<script type="text/javascript">
+
+
+</script></body>
+</html>

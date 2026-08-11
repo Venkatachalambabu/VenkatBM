@@ -1,0 +1,23 @@
+<!-- testng-jobs.xml -->
+<suite name="Job Form and order Form" verbose="2">
+	<test name="Jobs">
+		<classes>
+			<class name="Steps_Execution.Executions">
+				<methods>
+					<include name="open_the_browser" />
+					<include name="the_login_credentials" />
+					<include name="Job_Page" />
+					<include name="Add_the_order_item" />
+					<include name="Multi_quotation" />
+					<include name="Job_form_Price_calculation" />
+					<include name="All_activites" />
+					<include name="Add_invoice" />
+					<include name="View_dates_and_notes" />
+					<include name="Sent_Quotation_Invoice" />
+				</methods>
+			</class>
+
+		</classes>
+
+	</test>
+</suite>

@@ -1,0 +1,15 @@
+<!-- testng-Product.xml -->
+<suite name="Settings" verbose="2">
+  <test name="Settings">
+    <classes>
+      <class name="Steps_Execution.Executions">
+        <methods>
+			 <include name="open_the_browser"/>
+          <include name="the_login_credentials"/>
+          <include name="Standard_Tax_Creation"/>
+
+        </methods>
+      </class>
+    </classes>
+  </test>
+</suite>

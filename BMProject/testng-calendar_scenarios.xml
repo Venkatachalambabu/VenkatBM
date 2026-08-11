@@ -1,0 +1,35 @@
+<!-- testng-contacts.xml -->
+<suite name="CalendarSuite" verbose="2">
+  <test name="Calendar">
+    <classes>
+      <class name="Steps_Execution.Executions">
+        <methods>
+			 <include name="open_the_browser"/>
+            <include name="the_login_credentials"/>
+             <include name="Calendar_Scenarios"/>
+             <include name="Repeat_Appointment_Section"/>
+        </methods>
+      </class>
+    </classes>
+  </test>
+</suite>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

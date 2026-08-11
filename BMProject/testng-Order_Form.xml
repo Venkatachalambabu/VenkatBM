@@ -1,0 +1,16 @@
+<!-- testng-Order.xml -->
+<suite name="Order_item" verbose="2">
+  <test name="Order item">
+    <classes>
+      <class name="Steps_Execution.Executions">
+        <methods>
+			 <include name="open_the_browser"/>
+          <include name="the_login_credentials"/>
+          <include name="runAllProducts"/>
+          
+
+        </methods>
+      </class>
+    </classes>
+  </test>
+</suite>

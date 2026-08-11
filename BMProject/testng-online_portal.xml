@@ -1,0 +1,15 @@
+<!-- testng-contacts.xml -->
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="TradePortalSuite" verbose="2">
+  <test name="Online portal">
+    <classes>
+      <class name="Steps_Execution.Executions">
+        <methods>
+			 <include name="open_the_browser"/>
+          <include name="the_login_credentials"/>
+          <include name="Online_Order_info"/>
+        </methods>
+      </class>
+    </classes>
+  </test>
+</suite>

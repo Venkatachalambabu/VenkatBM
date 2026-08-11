@@ -1,0 +1,16 @@
+<!-- testng-Product.xml -->
+<suite name="Productsuite" verbose="2">
+  <test name="Product">
+    <classes>
+      <class name="Steps_Execution.Executions">
+        <methods>
+			 <include name="open_the_browser"/>
+          <include name="the_login_credentials"/>
+          <include name="Add_new_product"/>
+<!--       <include name="Add_new_slat_product"/>-->
+         <!-- <include name="Add_new_shutter_product"/>-->
+        </methods>
+      </class>
+    </classes>
+  </test>
+</suite>

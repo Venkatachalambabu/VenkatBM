@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="DashboardSuite" verbose="2">
+<test name="Dashboard">
+    <classes>
+     <class name="Steps_Execution.Executions">
+        <methods>
+			 <include name="open_the_browser"/>
+            <include name="the_login_credentials"/>
+            <include name="Dashboard_Scenarios"/>
+       </methods>
+      </class>
+    </classes>
+  </test>
+</suite>
+
+

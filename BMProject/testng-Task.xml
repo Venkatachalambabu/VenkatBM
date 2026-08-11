@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="TaskSuite" verbose="2">
+<test name="Task">
+     <classes>
+     <class name="Steps_Execution.Executions">
+     <methods>
+			<include name="open_the_browser"/>
+            <include name="the_login_credentials"/>
+            <include name="Task"/>
+       </methods>
+      </class>
+    </classes>
+  </test>
+</suite>

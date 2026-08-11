@@ -1,0 +1,17 @@
+<!-- testng-appointment.xml -->
+<suite name="AppointmentSuite" verbose="2">
+  <test name="Appointment">
+    <classes>
+      <class name="Steps_Execution.Executions">
+        <methods>
+			 <include name="open_the_browser"/>
+            <include name="the_login_credentials"/>
+            <include name="Appoinment_Runner"/>
+            <include name="Calender_Setting_integration"/>
+        </methods>
+      </class>
+    </classes>
+  </test>
+</suite>
+
+

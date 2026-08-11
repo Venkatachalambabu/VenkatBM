@@ -1,0 +1,24 @@
+SELECT * FROM `bm_fieldOptionLink` WHERE `fol_fieldId` = 6511 AND `fol_productId` = 98 AND fol_linkType=1;
+
+
+SELECT * FROM `bm_fields` WHERE `fi_productId` = 98 AND `fi_fabricorcolor` = 0 AND `fi_showFieldOnJob` = 1 AND `fi_isMainField` = 0 AND `fi_status` = 0 AND fi_fieldType =3;
+
+
+SELECT fol_optionId FROM `bm_fieldOptionLink` WHERE `fol_fieldId` = 6511 AND `fol_productId` = 98 AND fol_linkType=1 AND fol_status=0 ORDER BY fol_seq ASC;
+
+
+SELECT fi_fieldId,
+fi_defaultOption
+FROM bm_fields
+WHERE fi_productId = 67
+  AND fi_fieldName = 'Canopy'
+  AND fi_fabricorcolor = 0
+  AND fi_showFieldOnJob = 1
+  AND fi_isMainField = 0
+  AND fi_status = 0
+  AND fi_fieldType = 3;
+  
+  SELECT COUNT(*) AS total_rows FROM `bm_jobdetails` WHERE `jd_status` = 0;
+  
+  bm_productpricemap
+  bm_productgroupdetails

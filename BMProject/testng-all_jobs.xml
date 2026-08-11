@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AllJobsSuite" verbose="2">
+  <test name="All Jobs">
+    <classes>
+      <class name="Steps_Execution.Executions">
+        <methods>
+          <include name="open_the_browser"/>
+          <include name="the_login_credentials"/>
+           <include name="allJobs"/>
+        </methods>
+      </class>
+    </classes>
+  </test>
+</suite>

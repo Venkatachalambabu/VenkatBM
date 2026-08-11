@@ -1,0 +1,14 @@
+<!-- testng-contacts.xml -->
+<suite name="ContactsSuite" verbose="2">
+  <test name="Contacts">
+    <classes>
+      <class name="Steps_Execution.Executions">
+        <methods>
+			 <include name="open_the_browser"/>
+          <include name="the_login_credentials"/>
+       <include name="Add_Customer_info"/>
+        </methods>
+      </class>
+    </classes>
+  </test>
+</suite>
